@@ -1,0 +1,3 @@
+# Toutes les routes de l app sont servies par index.html : sans cette regle,
+# ouvrir /prime-time directement renverrait un 404.
+/*    /index.html   200
